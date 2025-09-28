@@ -1,16 +1,29 @@
-# login_app
+# Flutter Login App with Firebase Authentication
 
-A new Flutter project.
 
-## Getting Started
+The app allows users to register and log in using Firebase Authentication. After login, users are greeted by their full name on the home page and can log out.
 
-This project is a starting point for a Flutter application.
+# Features
 
-A few resources to get you started if this is your first Flutter project:
+Register new users with Full Name, Email, and Password
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Login existing users with Email and Password
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Input validation for all fields
+
+Home page that greets the user by name
+
+Logout button that signs the user out and redirects to the login page
+
+
+# Testing Scenarios
+
+New user registration → Enter Full Name, Email, Password → redirect to HomePage.
+
+Existing user login → Login with same email/password → redirect to HomePage.
+
+Logout → Tap logout icon → returns to LoginPage.
+
+Validation → Invalid email, short password, or empty fields show error messages.
+
+
